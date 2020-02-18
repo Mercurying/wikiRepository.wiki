@@ -1,1 +1,1 @@
-this is first wiki page
+this is mercury wiki home.
