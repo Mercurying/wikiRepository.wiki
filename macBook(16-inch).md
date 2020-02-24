@@ -89,7 +89,7 @@ type-c转接头
 扩展坞  
 无绒软布
 #### 3.软件安装
-     命令行工具bash->fish->Zsh    
+     命令行工具bash->fish->Zsh(zsh+oh-my-zsh)    
 
  
 
